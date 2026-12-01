@@ -32,8 +32,8 @@ github:
     allow_update_branch: true
     del_branch_on_merge: true
   protected_branches:
-    main: {}
-    asf-site: {}
+    main: []
+    asf-site: []
 
 notifications:
   commits:      site-notify@rai.apache.org
